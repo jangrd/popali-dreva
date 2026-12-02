@@ -1,0 +1,951 @@
+fileFormatVersion: 2
+guid: 13e1c920ca1e7794f9c84c520110b1c2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8415579289294317763
+    second: 16x16 Walk-Sheet_enemy_0
+  - first:
+      213: -8381165954741277828
+    second: 16x16 Walk-Sheet_enemy_1
+  - first:
+      213: 3116041683328966640
+    second: 16x16 Walk-Sheet_enemy_2
+  - first:
+      213: 5183444356244439879
+    second: 16x16 Walk-Sheet_enemy_3
+  - first:
+      213: 6683090058261010946
+    second: 16x16 Walk-Sheet_enemy_4
+  - first:
+      213: 1443919343270745069
+    second: 16x16 Walk-Sheet_enemy_5
+  - first:
+      213: -5408501873844376860
+    second: 16x16 Walk-Sheet_enemy_6
+  - first:
+      213: 7599414238220144641
+    second: 16x16 Walk-Sheet_enemy_7
+  - first:
+      213: -8910191826335567854
+    second: 16x16 Walk-Sheet_enemy_8
+  - first:
+      213: 8894486663050959354
+    second: 16x16 Walk-Sheet_enemy_9
+  - first:
+      213: -6052892428339034193
+    second: 16x16 Walk-Sheet_enemy_10
+  - first:
+      213: 7724311895716438458
+    second: 16x16 Walk-Sheet_enemy_11
+  - first:
+      213: -1426364940544509864
+    second: 16x16 Walk-Sheet_enemy_12
+  - first:
+      213: -3025484440424876532
+    second: 16x16 Walk-Sheet_enemy_13
+  - first:
+      213: 3219497993206511089
+    second: 16x16 Walk-Sheet_enemy_14
+  - first:
+      213: -5484004344868647957
+    second: 16x16 Walk-Sheet_enemy_15
+  - first:
+      213: 6219187076879887512
+    second: 16x16 Walk-Sheet_enemy_16
+  - first:
+      213: -59599099115825552
+    second: 16x16 Walk-Sheet_enemy_17
+  - first:
+      213: 4309299000028902492
+    second: 16x16 Walk-Sheet_enemy_18
+  - first:
+      213: -3278315901533833960
+    second: 16x16 Walk-Sheet_enemy_19
+  - first:
+      213: -1654996019145988087
+    second: 16x16 Walk-Sheet_enemy_20
+  - first:
+      213: 5473846460979043866
+    second: 16x16 Walk-Sheet_enemy_21
+  - first:
+      213: 6308693754789538455
+    second: 16x16 Walk-Sheet_enemy_22
+  - first:
+      213: 5195203912430774137
+    second: 16x16 Walk-Sheet_enemy_23
+  - first:
+      213: -2797299668158512642
+    second: 16x16 Walk-Sheet_enemy_24
+  - first:
+      213: 6290196802109470174
+    second: 16x16 Walk-Sheet_enemy_25
+  - first:
+      213: 3481690821854319108
+    second: 16x16 Walk-Sheet_enemy_26
+  - first:
+      213: -3850536478014082775
+    second: 16x16 Walk-Sheet_enemy_27
+  - first:
+      213: 6135280797956557116
+    second: 16x16 Walk-Sheet_enemy_28
+  - first:
+      213: 8878122234374830077
+    second: 16x16 Walk-Sheet_enemy_29
+  - first:
+      213: -7050173934804314449
+    second: 16x16 Walk-Sheet_enemy_30
+  - first:
+      213: -4213160569890970137
+    second: 16x16 Walk-Sheet_enemy_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 167
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d375a7a593bd53b80800000000000000
+      internalID: -8415579289294317763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_1
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 167
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b6c0038fd10bb80800000000000000
+      internalID: -8381165954741277828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_2
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 167
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff1228c6676e3b20800000000000000
+      internalID: 3116041683328966640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_3
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 167
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74304fecd2b4fe740800000000000000
+      internalID: 5183444356244439879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_4
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 143
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a979cdffa1fbc50800000000000000
+      internalID: 6683090058261010946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_5
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 143
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3d7f31ef4d90410800000000000000
+      internalID: 1443919343270745069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_6
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 143
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eaa872833421f4b0800000000000000
+      internalID: -5408501873844376860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_7
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 143
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100582a7cfa867960800000000000000
+      internalID: 7599414238220144641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 119
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210fdaefdb3a85480800000000000000
+      internalID: -8910191826335567854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_9
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 119
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af91a9abe709f6b70800000000000000
+      internalID: 8894486663050959354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 119
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa74331f76ecffba0800000000000000
+      internalID: -6052892428339034193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_11
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 119
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1a0867eb4423b60800000000000000
+      internalID: 7724311895716438458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_12
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 95
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858f5cec4a8843ce0800000000000000
+      internalID: -1426364940544509864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 96
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06f00f5ee15306d0800000000000000
+      internalID: -3025484440424876532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_14
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 95
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f538200e54fdac20800000000000000
+      internalID: 3219497993206511089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_15
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 96
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebc7659a17e4e3b0800000000000000
+      internalID: -5484004344868647957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_16
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 71
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c202d12bdfe4650800000000000000
+      internalID: 6219187076879887512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_17
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 71
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07694446fe24c2ff0800000000000000
+      internalID: -59599099115825552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_18
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 71
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c543bafdb94bdcb30800000000000000
+      internalID: 4309299000028902492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_19
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 71
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815bf8b8e051182d0800000000000000
+      internalID: -3278315901533833960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_20
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 47
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9082e1e93e54809e0800000000000000
+      internalID: -1654996019145988087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_21
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 47
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e5fa5ca5207fb40800000000000000
+      internalID: 5473846460979043866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_22
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 47
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79aa4fa8b8bfc8750800000000000000
+      internalID: 6308693754789538455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_23
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 47
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977e728de62191840800000000000000
+      internalID: 5195203912430774137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 23
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef10815c5cefd29d0800000000000000
+      internalID: -2797299668158512642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 23
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed578052aa44b4750800000000000000
+      internalID: 6290196802109470174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_26
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 23
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4025d5e0b53715030800000000000000
+      internalID: 3481690821854319108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_27
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 23
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92179496975209ac0800000000000000
+      internalID: -3850536478014082775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_28
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39c97f2165e42550800000000000000
+      internalID: 6135280797956557116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_29
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7b864422d653b70800000000000000
+      internalID: 8878122234374830077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_30
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa65543e820c82e90800000000000000
+      internalID: -7050173934804314449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Walk-Sheet_enemy_31
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e567f1b8c8d785c0800000000000000
+      internalID: -4213160569890970137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      16x16 Walk-Sheet_enemy_0: -8415579289294317763
+      16x16 Walk-Sheet_enemy_1: -8381165954741277828
+      16x16 Walk-Sheet_enemy_10: -6052892428339034193
+      16x16 Walk-Sheet_enemy_11: 7724311895716438458
+      16x16 Walk-Sheet_enemy_12: -1426364940544509864
+      16x16 Walk-Sheet_enemy_13: -3025484440424876532
+      16x16 Walk-Sheet_enemy_14: 3219497993206511089
+      16x16 Walk-Sheet_enemy_15: -5484004344868647957
+      16x16 Walk-Sheet_enemy_16: 6219187076879887512
+      16x16 Walk-Sheet_enemy_17: -59599099115825552
+      16x16 Walk-Sheet_enemy_18: 4309299000028902492
+      16x16 Walk-Sheet_enemy_19: -3278315901533833960
+      16x16 Walk-Sheet_enemy_2: 3116041683328966640
+      16x16 Walk-Sheet_enemy_20: -1654996019145988087
+      16x16 Walk-Sheet_enemy_21: 5473846460979043866
+      16x16 Walk-Sheet_enemy_22: 6308693754789538455
+      16x16 Walk-Sheet_enemy_23: 5195203912430774137
+      16x16 Walk-Sheet_enemy_24: -2797299668158512642
+      16x16 Walk-Sheet_enemy_25: 6290196802109470174
+      16x16 Walk-Sheet_enemy_26: 3481690821854319108
+      16x16 Walk-Sheet_enemy_27: -3850536478014082775
+      16x16 Walk-Sheet_enemy_28: 6135280797956557116
+      16x16 Walk-Sheet_enemy_29: 8878122234374830077
+      16x16 Walk-Sheet_enemy_3: 5183444356244439879
+      16x16 Walk-Sheet_enemy_30: -7050173934804314449
+      16x16 Walk-Sheet_enemy_31: -4213160569890970137
+      16x16 Walk-Sheet_enemy_4: 6683090058261010946
+      16x16 Walk-Sheet_enemy_5: 1443919343270745069
+      16x16 Walk-Sheet_enemy_6: -5408501873844376860
+      16x16 Walk-Sheet_enemy_7: 7599414238220144641
+      16x16 Walk-Sheet_enemy_8: -8910191826335567854
+      16x16 Walk-Sheet_enemy_9: 8894486663050959354
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
